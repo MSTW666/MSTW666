@@ -87,8 +87,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 500px)" srcset="assets/generated/rhythm-m.svg?v=ba8f7074c77a">
-  <img alt="Coding rhythm — activity by hour and by weekday over the observed window of the public events feed." title="When I work — from the public events feed, aggregate only" src="assets/generated/rhythm.svg?v=28557b26bb1a">
+  <source media="(max-width: 500px)" srcset="assets/generated/rhythm-m.svg?v=5e87fb32bd89">
+  <img alt="Coding rhythm — activity by hour and by weekday over the observed window of the public events feed." title="When I work — from the public events feed, aggregate only" src="assets/generated/rhythm.svg?v=5430cc231128">
 </picture>
 
 <picture>
@@ -107,8 +107,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 500px)" srcset="assets/generated/contributions-m.svg?v=a6c730a9daec">
-  <img alt="A year of contributions drawn as a filled field" title="A year of contributions" src="assets/generated/contributions.svg?v=d183e2a5ea7f">
+  <source media="(max-width: 500px)" srcset="assets/generated/contributions-m.svg?v=5fdbcbd52bc5">
+  <img alt="A year of contributions drawn as a filled field" title="A year of contributions" src="assets/generated/contributions.svg?v=c72aadc7a929">
 </picture>
 
 <!-- ═══ 06 // AESTHETIC INPUTS ═══════════════════════════════════════════ -->
@@ -133,8 +133,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 500px)" srcset="assets/generated/fortune-m.svg?v=e95752a94ab5">
-  <img alt="A line that changes daily" title="Changes daily" src="assets/generated/fortune.svg?v=3a4baa19d079">
+  <source media="(max-width: 500px)" srcset="assets/generated/fortune-m.svg?v=b88cc52f9cab">
+  <img alt="A line that changes daily" title="Changes daily" src="assets/generated/fortune.svg?v=c6222ec0e66c">
 </picture>
 
 
